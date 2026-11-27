@@ -103,12 +103,16 @@ Test the USB settings with 1 ms exposures and check the frame rate in the status
 Once you have decided on the USB settings don't change them, as it can affect the timing.
 
 ### Pre-Processing - Turn it all off!
-Turn off ALL preprocessing as it will slow your recording and could affect timing, and will also mess with the recorded data. No darks, flats, gradient rmoval etc.
+Turn off ALL preprocessing as it will slow your recording and could affect timing, and will also mess with the recorded data. No darks, flats, gradient removal, hot/cold pixel removal etc.
 
-You can apply darks and flats in post processing in TANGRA or PyMovie if necessary. It is not usually necessary for occultations
+You can apply darks and flats in post processing in TANGRA or PyMovie if necessary. It is not usually necessary for occultations.
 
 ### Graphics Card
 SharpCap has an option to use the Graphics card for screen display (not video processing). Not usually necessary but you can turn it on if your display is not keeping up or if you having processing load issues.
+
+### Set SharpCap Priority to High
+
+Set the SharpCap Windows Priority to High. Follow the instructions here [SharpCap Priority](https://github.com/labstercam/occultation-how-to-guide/blob/main/Setup%20for%20Accurate%20PC%20Timing.md#7-sharpcap-priority)
 
 
 
