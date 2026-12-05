@@ -101,13 +101,13 @@ For recording and telescope control use **SharpCap Pro**. License is needed (~$2
 
 **Tangra4** is used for light curve reduction, analysis and reporting.**Highly recommended**. http://www.hristopavlov.net/Tangra4/index.html
 
-**PyMovie/PyOTE** is another program for light curve reduction and analysis. https://github.com/bob-anderson-ok/py-ote  
+**PyMovie/PyOTE** (optional) is another program for light curve reduction and analysis. https://github.com/bob-anderson-ok/py-ote  
 
 Personally I prefer Tangra, and it is better integrated with Occultation Manager at the moment so will be easier for beginners to get started, and has a very quick and easy analysis and reporting process.
 
 **Occult Watcher Cloud** account. Sign up here https://cloud.occultwatcher.net/login#
 
-**Occult4**. Highly sophisticated software for occultation predictions, analysis etc. Full installation is recommended only once you have gotten established in occultation observations. See install instrucions below for the minimum installation required to get started in conjunction with Occultation Manager. http://www.lunar-occultations.com/iota/occult4.htm  
+**Occult4** (optional). Highly sophisticated software for occultation predictions, analysis etc. Full installation is recommended only once you have gotten established in occultation observations. See install instrucions below for the minimum installation required to get started in conjunction with Occultation Manager. http://www.lunar-occultations.com/iota/occult4.htm  
 
 **Occult Watcher Desktop** (optional). Integrates with Occult Watcher Cloud and manages events with some reporting acability. Occultation Manager does many of the same things so you don't have to use Occult Watcher Desktop to get started. But Occult Watcher Desktop has better event searching and management, and can generate excellent star maps (using Occult4 software). You can manage without Occult Watcher Desktop when you are starting out, but recommend to use it.
 
