@@ -97,7 +97,7 @@ Need internet through WiFi or Ethernet
 ## Software
 For recording and telescope control use **SharpCap Pro**. License is needed (~$20).  Version 4.1 or later. https://www.sharpcap.co.uk/ 
 
-**Occulation Manager** is an add-in for SharpCap that manages and automates occultation recording, equipment setup and reporting. Highly recommended as otherwise you have to do a lot manually using many other software tools and systems, which is complicated and difficult to learn. https://github.com/labstercam/occultation-tools
+**Occultation Manager** is an add-in for SharpCap that manages and automates occultation recording, equipment setup and reporting. Highly recommended as otherwise you have to do a lot manually using many other software tools and systems, which is complicated and difficult to learn. https://github.com/labstercam/occultation-tools
 
 **Tangra4** is used for light curve reduction, analysis and reporting.**Highly recommended**. http://www.hristopavlov.net/Tangra4/index.html
 
