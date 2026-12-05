@@ -99,15 +99,15 @@ For recording and telescope control use **SharpCap Pro**. License is needed (~$2
 
 **Occulation Manager** is an add-in for SharpCap that manages and automates occultation recording, equipment setup and reporting. Highly recommended as otherwise you have to do a lot manually using many other software tools and systems, which is complicated and difficult to learn. https://github.com/labstercam/occultation-tools
 
-**TANGRA3** is used for light curve reduction. http://www.hristopavlov.net/Tangra3/
+**Tangra4** is used for light curve reduction, analysis and reporting.**Highly recommended**. http://www.hristopavlov.net/Tangra4/index.html
 
-**PyMovie/PyOTE** is another program for light curve reduction. https://github.com/bob-anderson-ok/py-ote  
+**PyMovie/PyOTE** is another program for light curve reduction and analysis. https://github.com/bob-anderson-ok/py-ote  
 
-Personally I prefer TANGRA, and it is better integrated with Occultation Manager at the moment so will be easier for beginners to get started
+Personally I prefer Tangra, and it is better integrated with Occultation Manager at the moment so will be easier for beginners to get started, and has a very quick and easy analysis and reporting process.
 
 **Occult Watcher Cloud** account. Sign up here https://cloud.occultwatcher.net/login#
 
-**Occult4**. Highly sophisticated software for occultation predictions, analysis, reporting etc. Full installation is recommended only once you have gotten established in occultation observations. See install instrucions below for the minimum installation required to get started in conjunction with Occultation Manager. Required if using TANGRA, optional if using PyMovie/PyOTER. http://www.lunar-occultations.com/iota/occult4.htm  
+**Occult4**. Highly sophisticated software for occultation predictions, analysis etc. Full installation is recommended only once you have gotten established in occultation observations. See install instrucions below for the minimum installation required to get started in conjunction with Occultation Manager. http://www.lunar-occultations.com/iota/occult4.htm  
 
 **Occult Watcher Desktop** (optional). Integrates with Occult Watcher Cloud and manages events with some reporting acability. Occultation Manager does many of the same things so you don't have to use Occult Watcher Desktop to get started. But Occult Watcher Desktop has better event searching and management, and can generate excellent star maps (using Occult4 software). You can manage without Occult Watcher Desktop when you are starting out, but recommend to use it.
 
@@ -131,25 +131,21 @@ Basic setup to begin doing occultations. More complex software can be installed 
 
 1. Sign up for an **Occult Watcher Cloud** account https://cloud.occultwatcher.net/login#
 2. Install NTP timing **NTP Installer** using https://github.com/labstercam/occultation-ntp-installer . Installs Meinberg NTP, NTP Time Server Monitor, and the PC performance enhancements. Do not install the GPS options unless you have a GPS PPS or NMEA receiver.
-3. Buy **SharpCap Pro** licence and install the software www.sharpcap.co.uk . Install drivers for your camera and equipment if necessary.
+3. Buy **SharpCap Pro** licence and install the software www.sharpcap.co.uk . Install drivers for your camera and equipment as necessary.
 4. Download and install **Occultation Manager** add-in for SharpCap https://github.com/labstercam/occultation-tools
-5. Download and install **TANGRA3** http://www.hristopavlov.net/Tangra3/
-6. Download and install **Occult4**, minimal setup (see below)
-7. Install the **AOTA addin** for TANGRA3. Open TANGRA3, go to Settings | Addins. Select "Occult Tools for Tangra", press 'Configure" then browse to the folder where Occult.exe is and select the folder.
-8. Optionally install **Occult Watcher** if you want more sophisticated event management and/or customisable star charts. https://www.occultwatcher.net/ (see below)
-9. If you want to use **PyMovie/PyOTE** instead of TANGRA download and install from https://github.com/bob-anderson-ok/py-ote 
+5. Download and install **Tangra4** http://www.hristopavlov.net/Tangra4/index.html
 
+Optional or later for more complex use:
+1. Optionally install **Occult Watcher** if you want more sophisticated event management and **Occult4** for customisable star charts. (see below)
+2. If you want to use **PyMovie/PyOTE** instead of Tangra download and install from https://github.com/bob-anderson-ok/py-ote 
 
+## Occult4 Minimal Setup (optional)
 
-## Occult4 Minimal Setup
+Occult4 is a very sophisticated program with a lot of features that are not needed when you are starting out, so recommend to not install it intially. Either do following minimal installs to just keep it easy, or do the full install and take you time to learn how to use Occult4 as necessary.
 
-**Note:** Tangra has a new TOTA analysis feature which can replace the AOTA analysis. So you may not need to install Occult4 to get started - see how you go using Tangra/TOTA first
+The **Occult4 star charts** are excellent and are the main feature that will be useful to beginners as they make it a lot easier to identify stars. 
 
-Occult4 is a very sophisticated program with a lot of features that are not needed when you are starting out, so recommend either the following minimal installs to just keep it easy, or do the full install and take you time to learn how to use Occult4 as necessary.
-
-As a beginner the only Occult4 functionality that is essential is the AOTA analysis. If you choose to use PyMovie/PyOTE you don't need AOTA.
-
-### The minimal setup for Occult4 to use AOTA occultation analysis.
+### The minimal setup for Occult4.
 Download and minimal install may take 10-20 minutes. Full install takes much longer.
 
 1. Go to http://www.lunar-occultations.com/iota/occult4.htm and follow instructions for download and install using OccultInstaller.zip
@@ -160,17 +156,17 @@ Download and minimal install may take 10-20 minutes. Full install takes much lon
 6. Allow download of InstallResources.zip if prompted.
 7. Allow each downloads when prompted
 
-At this point you will be taken to the Settings page where you can set up email and other users settings. These are not required to be able to use the AOTA analysis so are optional.
+At this point you will be taken to the Settings page where you can set up email and other users settings. These are not required to be able to use the star charts analysis so are optional.
 
-You will then be prompted to update a lot of data and resources. Again, these are not required to be able to use the AOTA analysis so are optional at this stage. 
+You will then be prompted to update a lot of data and resources. See below for which data is needed for the star charts. 
 
 ### Minimal Occult4 download for Occult4 Star Charts
-Occult4 generates really nice customisable star charts which are very helpful, but not essential as Occultation Manager can identify the target star and online catalog images are available. Occult4 star charts are better so recommded to install at some stage.
+Occult4 generates really nice customisable star charts which are very helpful, but not essential as Occultation Manager can identify the target star and online catalog images are available. Occult4 star charts are better so recommended to install at some stage.
 
 Minimum required are the GAIA catalog downloads (one of the items 40-43) for the magnitude limit you want (recommend mag 16 for 8"+ telescopes). This can be several GB download and if you have a PC with a small capacity drive (e.g. 64BG) this might be a problem.
 
 ### Full Occult4 setup
-You will at some stage want the full Occult4 setup to be able to run predictions, examine asteroid and star information, do muuti-chord occultation analysis, double star analysis etc. So at some stage download all the Occult4 resources and complete the install, following the installation guidance on the webpage and the Occult4 help. You may need help or assitance from an experienced observer. 
+You will at some stage want the full Occult4 setup to be able to run predictions, examine asteroid and star information, do muuti-chord occultation analysis and shape model fitting etc. So at some stage download all the Occult4 resources and complete the install, following the installation guidance on the webpage and the Occult4 help. You may need help or assistance from an experienced observer. 
 
 ## Occult Watcher Setup
 Download and install from https://www.occultwatcher.net/
@@ -179,9 +175,11 @@ Open Occult Watcher. You may need to start it from an icon from the Windows star
 
 Follow the configruation instructions here to set up you location and enter your Occult Watcher Cloud credentials. https://www.occultwatcher.net/Configuration.html
 
-Set up the Occult Tools addin to enable prediction details and star charts. Follow the instructions here https://www.occultwatcher.net/MoreAddins.html
+Set up the Occult Tools addin to enable prediction details and star charts. Follow the instructions here http://www.hristopavlov.net/Tangra4/addins.html
 
 Configure which feeds you want to use.
+
+Note that Occult Watcher Cloud is now the main way to find and announce events and has a lot more events available to search. Most observers use OWC to find events, then they are available in Occult Watcher Desktop.
 
 
 # Resources
